@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Life Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Theme Toggle -->
+  <button id="theme-toggle" aria-label="Toggle light/dark mode">🌙</button>
+
+  <!-- Main Dashboard Grid -->
+  <main class="dashboard">
+
+    <!-- Greeting Widget -->
+    <section id="greeting-widget" class="widget">
+      <div class="greeting-info">
+        <p id="greeting-text" class="greeting-text"></p>
+        <h1 id="greeting-name" class="greeting-name"></h1>
+        <p id="clock-time" class="clock-time"></p>
+        <p id="clock-date" class="clock-date"></p>
+      </div>
+      <div class="name-form">
+        <input
+          type="text"
+          id="name-input"
+          placeholder="Enter your name…"
+          maxlength="40"
+          aria-label="Your name"
+        />
+        <button id="name-save-btn">Save</button>
+        <span id="name-error" class="error-msg" role="alert"></span>
+      </div>
+    </section>
+
+    <!-- Focus Timer Widget -->
+    <section id="focus-timer-widget" class="widget">
+      <h2 class="widget-title">Focus Timer</h2>
+      <p id="timer-display" class="timer-display">25:00</p>
+      <div class="timer-controls">
+        <button id="timer-start-btn">Start</button>
+        <button id="timer-stop-btn">Stop</button>
+        <button id="timer-reset-btn">Reset</button>
+      </div>
+      <div class="duration-form">
+        <input
+          type="number"
+          id="duration-input"
+          placeholder="Minutes (1–120)"
+          min="1"
+          max="120"
+          aria-label="Custom timer duration in minutes"
+        />
+        <button id="duration-save-btn">Set</button>
+        <span id="duration-error" class="error-msg" role="alert"></span>
+      </div>
+    </section>
+
+    <!-- To-Do List Widget -->
+    <section id="todo-list-widget" class="widget">
+      <h2 class="widget-title">To-Do <span id="todo-count" class="todo-count">0 tasks left</span></h2>
+      <div class="task-form">
+        <input
+          type="text"
+          id="task-input"
+          placeholder="Add a new task…"
+          maxlength="200"
+          aria-label="New task text"
+        />
+        <button id="task-add-btn">Add</button>
+        <span id="task-error" class="error-msg" role="alert"></span>
+      </div>
+      <ul id="task-list" class="task-list" aria-label="Task list"></ul>
+    </section>
+
+    <!-- Quick Links Widget -->
+    <section id="quick-links-widget" class="widget">
+      <h2 class="widget-title">Quick Links</h2>
+      <div class="link-form">
+        <input
+          type="text"
+          id="link-label-input"
+          placeholder="Label"
+          maxlength="60"
+          aria-label="Link label"
+        />
+        <input
+          type="url"
+          id="link-url-input"
+          placeholder="https://example.com"
+          maxlength="500"
+          aria-label="Link URL"
+        />
+        <button id="link-add-btn">Add</button>
+        <span id="link-error" class="error-msg" role="alert"></span>
+      </div>
+      <ul id="links-list" class="links-list" aria-label="Quick links list"></ul>
+    </section>
+
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
